@@ -1,4 +1,4 @@
-# One-Step and Two-Step Block Methods for Third-Order Nonlinear Singular Boundary Value Problems of the Lane-Emden-Fowler type
+# One-Step and Two-Step Block Methods for the Solutions of Third-Order Nonlinear Singular Boundary Value Problems of the Lane-Emden-Fowler type
 
 This repository contains Wolfram Mathematica notebooks for the symbolic derivation, local truncation error (LTE) analysis, zero-stability verification, and linear stability analysis of continuous hybrid block methods designed for third-order nonlinear boundary value problems (BVPs), such as third-order Lane–Emden–Fowler equations:
 
